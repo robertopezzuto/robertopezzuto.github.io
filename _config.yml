@@ -37,6 +37,7 @@ author:
   googlescholar    : "https://scholar.google.com/citations?user=fSMtYacAAAAJ&hl=en&oi=ao"
   impactstory      : # URL
   orcid            : "https://orcid.org/0000-0002-9236-7488"
+  repec            : # URL of the RePEc/IDEAS author page, e.g. "https://ideas.repec.org/f/ppe1137.html" (leave empty until it is live)
   semantic         : # URL
   pubmed           : # URL
   researchgate     : # URL
