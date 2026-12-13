@@ -1,36 +1,47 @@
 ---
 layout: archive
-title: "Publications"
+title: "Research"
 permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{https://scholar.google.com/citations?user=fSMtYacAAAAJ&hl=en&oi=ao}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<h2>Working Papers</h2><hr />
 
+<p>
+  <strong>When Fewer Bids Increase Competition: Buyer Surplus Enhancing Mergers in Single-Award Procurement Auctions</strong><br />
+  with Gian Luigi Albano and Walter Ferrarese<br />
+  <em>CEIS Research Paper</em> No. 607, 2025.
+  [<a href="https://ceistorvergata.it/RePEc/rpaper/RP607.pdf">PDF</a>]
+</p>
+<p>
+  In a single-lot low-price auction, a merger can be simultaneously profitable and increase the buyer's surplus, even in the absence of cost synergies. The result hinges on firms' costs exhibiting a discontinuity, due to short-term capacity constraints or non-linear contractual agreements.
+</p>
 
+<p>
+  <strong>Should I Share or Should I Not? On the Sharing of Information on Past Performance in Procurement</strong><br />
+  with Gian Luigi Albano, Walter Ferrarese and Alberto Iozzi<br />
+  <em>CEIS Research Paper</em> No. 598, 2025.
+  [<a href="https://www-2020.ceistorvergata.it/public/files/Research_Papers/RP598.pdf">PDF</a>]
+</p>
+<p>
+  Public buyers can use debarment lists of under-performing suppliers to provide incentives for quality. We study whether these lists should be shared across contracting authorities: sharing strengthens the punishment for poor performance, but also spreads the consequences of erroneous quality assessments.
+</p>
 
+<h2>Publications</h2><hr />
+
+<p>
+  <strong>The Age Distribution of the Labour Force as Evidence of Prior Production Movements: The Italian Data for 1911 and the Long Swing in Investment from Unification to the Great War</strong><br />
+  <em>Rivista di storia economica</em>, 35(3), 2019, pp. 249–268.
+  [<a href="https://ideas.repec.org/a/mul/jrkmxm/doi10.1410-98219y2019i3p249-268.html">Link</a>]
+  [<a href="https://www.bancaditalia.it/pubblicazioni/quaderni-storia/2017-0042/QSE-42.pdf">Working paper version</a>]
+</p>
+
+<h2>Work in Progress</h2><hr />
+
+<p>
+  <strong>Merchant or Agency? Platform Intermediaries' Choice of Business Model</strong> (provisional title)
+</p>
+
+<p>See also my <a href="https://scholar.google.com/citations?user=fSMtYacAAAAJ&hl=en">Google Scholar profile</a>.</p>

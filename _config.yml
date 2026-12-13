@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Roberto Pezzuto"
 title_separator          : "-"
 name                     : &name "Roberto Pezzuto"
-description              : &description "Post-doc Researcher"
+description              : &description "Economist – Public Procurement and Industrial Organization"
 url                      : https://robertopezzuto.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
@@ -25,9 +25,9 @@ author:
   avatar           : "profile.png"
   name             : "Roberto Pezzuto"
   pronouns         : # example: "she/her"  
-  bio              : "Post-doc Researcher"
+  bio              : "Procurement Design Specialist"
   location         : "Rome"
-  employer         : "Tor Vergata University"
+  employer         : "Consip S.p.A."
   uri              : # URL
   email            : # Email
 
@@ -51,7 +51,7 @@ author:
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
-  bluesky          : "finrodfelagund.bsky.social" # Replace this with you Bluesky username
+  bluesky          : # Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -60,7 +60,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "robertopezzuto"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
