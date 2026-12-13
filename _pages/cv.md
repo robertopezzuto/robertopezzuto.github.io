@@ -12,7 +12,7 @@ redirect_from:
 Experience
 ======
 * Procurement Design Specialist, Consip S.p.A. (current)
-* Post-doc Researcher, Department of Economics and Finance, University of Rome "Tor Vergata" (from 2024)
+* Post-doc Researcher, Department of Economics and Finance, University of Rome "Tor Vergata" (2024–2026)
 
 Education
 ======
@@ -45,9 +45,9 @@ Conferences & Workshops
 Teaching
 ======
 <ul>
-  <li><strong>Microeconomics</strong> (graduate, co-lecturer) – Luiss "Guido Carli" University (2023–present)</li>
-  <li><strong>Industrial Organization</strong> (bachelor, TA) – Luiss "Guido Carli" University (2025–present)</li>
-  <li><strong>Industrial Organization</strong> (bachelor, TA) – University of Rome Tor Vergata (2024–present)</li>
+  <li><strong>Industrial Organization</strong> (bachelor, TA) – Luiss "Guido Carli" University (2025–2026)</li>
+  <li><strong>Industrial Organization</strong> (bachelor, TA) – University of Rome Tor Vergata (2024–2026)</li>
+  <li><strong>Microeconomics</strong> (graduate, co-lecturer) – Luiss "Guido Carli" University (2023–2026)</li>
   <li><strong>Public Economics</strong> (graduate, TA) – Luiss "Guido Carli" University (2024–2025)</li>
   <li><strong>Microeconomics</strong> (graduate, TA) – University of Rome Tor Vergata (2020–2023)</li>
 </ul>
