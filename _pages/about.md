@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am an economist working on public procurement. I am currently a Procurement Design Specialist at [Consip S.p.A.](https://www.consip.it/), the Italian central purchasing body, where I work on the design of public tenders. I continue to do academic research on auctions, procurement and industrial organization.
+I am an economist working on public procurement. I am currently a Procurement Design Specialist at [Consip S.p.A.](https://www.consip.it/), the Italian central purchasing body. I continue to do academic research on auctions, procurement and industrial organization.
 
 My research studies how information and strategic interactions shape competitive markets, with a focus on auction-based markets and public procurement. Recent work shows how seemingly disadvantageous conditions, like fewer competitors, can sometimes enhance buyer surplus, and how sharing information on suppliers' past performance across public buyers affects incentives to deliver quality. Ongoing work examines platform intermediaries' choice between merchant and agency business models.
 
