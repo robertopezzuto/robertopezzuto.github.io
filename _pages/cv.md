@@ -18,8 +18,8 @@ Education
 ======
 * Ph.D. in Economics and Finance, University of Rome "Tor Vergata", 2025
   * Thesis: *Essays in Public Procurement and Intermediaries' Competition*. Advisors: Eloisa Campioni and Alberto Iozzi
-* M.Sc. in Economics, University of Rome "Tor Vergata", 2018
-* M.Sc. in Philosophy of the Social Sciences, London School of Economics, 2016 (Distinction)
+* M.Sc. in Economics, University of Rome "Tor Vergata", 2018 (110/110 cum laude, with special mention)
+* M.Sc. in Philosophy of the Social Sciences, London School of Economics, 2016
 * B.Sc. in Economics, University of Rome "Tor Vergata", 2014
 
 Research
