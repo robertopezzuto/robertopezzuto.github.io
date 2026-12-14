@@ -1,6 +1,8 @@
 ---
 permalink: /
 title: "About Me"
+seo_title: "Roberto Pezzuto – Economist, Public Procurement"
+description: "Roberto Pezzuto is an economist working on public procurement, auctions and industrial organization. Procurement Design Specialist at Consip; Ph.D. in Economics and Finance, University of Rome Tor Vergata."
 author_profile: true
 redirect_from: 
   - /about/

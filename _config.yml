@@ -142,9 +142,23 @@ og_image                 :  # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : Person
+  name                   : "Roberto Pezzuto"
+  job_title              : "Procurement Design Specialist"
+  works_for              : "Consip S.p.A."
+  alumni_of:
+    - "University of Rome Tor Vergata"
+    - "London School of Economics"
+  knows_about:
+    - "Public procurement"
+    - "Auctions"
+    - "Industrial organization"
+    - "Game theory"
+  links: # Profiles that belong to the same person (add the RePEc page once it is live)
+    - "https://scholar.google.com/citations?user=fSMtYacAAAAJ"
+    - "https://orcid.org/0000-0002-9236-7488"
+    - "https://www.linkedin.com/in/robertopezzuto/"
+    - "https://github.com/robertopezzuto"
 
 
 # Analytics
